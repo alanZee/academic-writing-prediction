@@ -42,8 +42,8 @@ git clone https://github.com/alanZee/academic-writing-prediction.git ~/.codex/sk
 
 - [SKILL.md](SKILL.md)：入口、总纲、任务范围与按需加载。
 - [论证流程](references/argument-architecture.md)：科学问题、实验判据、章节职责、段落与句间逻辑。
-- [章节指南](references/sections.md)、[语言与风格](references/style.md)、[预测证据边界](references/prediction-evidence.md)、[原创示例](references/examples.md)。
-- [来源及逐篇细读入口](references/sources.md)：版本对应与原文分析。
+- [章节指南](references/sections.md)、[语言与风格](references/style.md)、[预测证据边界](references/prediction-evidence.md)、[原创示例](references/examples.md)：含整体预测与内部导数修正的引言定位示范。
+- [来源及逐篇细读入口](references/sources.md)：版本对应与原文分析，以及按需使用的引言辅助来源。
 - [文献资源](assets/README.md)：JFM PDF、其余文献的原文链接及本地归档文件名；`agents/openai.yaml`：Codex 显示信息。
 
 - [修订工作指南](references/revision-workbench.md)：具体做法、迁移方法、可能不足、根因与反例、调整方向及润色示范。
