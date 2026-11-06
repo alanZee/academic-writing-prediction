@@ -48,6 +48,7 @@ git clone https://github.com/alanZee/academic-writing-prediction.git ~/.codex/sk
 
 - [修订工作指南](references/revision-workbench.md)：具体做法、迁移方法、可能不足、根因与反例、调整方向及润色示范。
 - [ARS＋Humanizer联合复核](references/ars-writing-quality.md)：来源分工、一次复核流程及学术适配。
+- [手稿审核自查表](references/manuscript-self-checklist.md)供常规审查后逐条复查。全文任务检查全部适用条目，局部任务检查相关条目及受影响的上下文。执行方式见[必做逐条复查](SKILL.md#checklist-review)。
 - [行为试用](references/behavioral-checks.md)：维护用任务、实际结果及有限验证范围，不是日常必读项。
 
 ## 许可
