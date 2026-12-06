@@ -56,6 +56,8 @@
 
 ## Results / Experiments
 
+时序预测及迁移任务先读[预测结果证据链与误差分析](prediction-results-analysis.md)，据其三层证据表规划小节和自然段职责；误差行为与空间伪影合并分析，代表案例围绕主要发现组织。
+
 开始本节任务前，读取[现象解释、机理论证与方法优势归因](results-interpretation-guidelines.md)，并按入口的[Results 论证规范](../SKILL.md#results-interpretation)完成证据判断、解释与归因、常规审查三个步骤。
 
 每小节回答一个支撑核心 claim 的问题，并交代其与研究目标的关系。按实际证据完成观察、比较、解释与结果定性，区分预设检验和探索分析。标题应覆盖本节核心比较，例如 One-step and rollout accuracy，但必须真的有相应实验；不能只点出有利的一项而掩盖同节主要对照。
